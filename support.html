@@ -61,8 +61,8 @@
   <main class="page-main">
     <section class="hero-card">
       <div class="eyebrow">
-        <span data-lang="en">iPhone &amp; iPad Support · Version 1.0.0</span>
-        <span data-lang="fr">Soutien iPhone et iPad · Version 1.0.0</span>
+        <span data-lang="en">iPhone &amp; iPad Support · Version 1.1.0</span>
+        <span data-lang="fr">Soutien iPhone et iPad · Version 1.1.0</span>
       </div>
       <h1 data-lang="en">ProofLog Technical Support</h1>
       <h1 data-lang="fr">Soutien technique ProofLog</h1>
@@ -100,23 +100,23 @@
             <tbody>
               <tr>
                 <td><strong>Local Vault Logging &amp; Amendments</strong></td>
-                <td>Unlimited entries, photos, voice memos &amp; append-only amendments with AES-256-GCM + SHA-256/512 + Secure Enclave signatures</td>
-                <td>Unlimited</td>
+                <td>Up to <strong>3</strong> sealed original entries (with AES-256-GCM + SHA-256/512 + Secure Enclave signatures); amending existing entries stays free</td>
+                <td>Unlimited entries, photos, voice memos &amp; amendments</td>
               </tr>
               <tr>
                 <td><strong>Live RFC 3161 Timestamps (DigiCert / FreeTSA / Sectigo)</strong></td>
-                <td>First <strong>5</strong> sealed entries live; #6+ seal locally and queue <code>pending-tsa</code></td>
-                <td>Unlimited live timestamps + automatic catchup for all queued <code>pending-tsa</code> entries</td>
+                <td>Included live on your first <strong>3</strong> sealed entries</td>
+                <td>Unlimited live timestamps + automatic catchup for any queued <code>pending-tsa</code> entries</td>
               </tr>
               <tr>
                 <td><strong>Court PDF</strong></td>
-                <td>Watermarked in-app QuickLook preview</td>
-                <td>Clean, unwatermarked Affidavit Court PDFs (Chronological Index, <code>Page X of Y</code> &amp; Bates stamps)</td>
+                <td>Watermarked in-app preview (view only)</td>
+                <td>Clean, unwatermarked Affidavit Court PDFs (Pro or one-time <strong>$29.99 Export Pass</strong>)</td>
               </tr>
               <tr>
-                <td><strong>Verification ZIP &amp; CSV Exports</strong></td>
-                <td>Pro required</td>
-                <td>Self-Verifying ZIP (originals, <code>.tsr</code> tokens, CA PEMs, redaction, offline <code>verify.html</code> &amp; <code>verify.py</code>) + CSV</td>
+                <td><strong>Verification ZIP, Read-Only <code>.proofshare</code> &amp; CSV</strong></td>
+                <td>Pro or Export Pass required</td>
+                <td>Included with Pro or one-time <strong>$29.99 Export Pass</strong> (originals, <code>.tsr</code> tokens, <code>share_policy.json</code>, offline <code>verify.html</code> &amp; <code>verify.py</code>)</td>
               </tr>
               <tr>
                 <td><strong>Bulk History Import &amp; OCR</strong></td>
@@ -139,7 +139,7 @@
         <details class="faq-item" open>
           <summary>What does "pending-tsa" mean and how do timestamps catch up?</summary>
           <div class="faq-body">
-            When an entry is created offline, without reachable timestamp servers, or after you have used your 5 free live RFC 3161 timestamps, ProofLog still seals the entry immediately with its full local v8 SHA-256/SHA-512 hash chain and hardware signature, and marks it <code>pending-tsa</code> to preserve sequence order. Upgrading to ProofLog Pro—or pulling down to refresh the Timeline when online—automatically anchors pending entries with a trusted post-seal timestamp.
+            When an entry is created offline or without reachable timestamp servers, ProofLog still seals the entry immediately with its full local v8 SHA-256/SHA-512 hash chain and hardware signature, and marks it <code>pending-tsa</code> to preserve sequence order. Upgrading to ProofLog Pro—or pulling down to refresh the Timeline when online—automatically anchors pending entries with a trusted post-seal timestamp.
           </div>
         </details>
 
@@ -191,7 +191,7 @@
         <p>Please include:</p>
         <ul>
           <li>Your device model (e.g., iPhone 16 Pro, iPad Air) and iOS / iPadOS version</li>
-          <li>Your ProofLog version (found in App Store / iOS Settings; current release <code>1.0.0</code>)</li>
+          <li>Your ProofLog version (found in App Store / iOS Settings; current release <code>1.1.0</code>)</li>
           <li>Clear steps to reproduce the issue and any visible status message</li>
         </ul>
         <div class="callout callout-amber">
@@ -219,23 +219,23 @@
             <tbody>
               <tr>
                 <td><strong>Consignation locale et modifications</strong></td>
-                <td>Entrées illimitées, photos, mémos vocaux et modifications en ajout uniquement avec AES-256-GCM + SHA-256/512 + signature Secure Enclave</td>
-                <td>Illimité</td>
+                <td>Jusqu'à <strong>3</strong> entrées originales scellées gratuitement (AES-256-GCM + SHA-256/512 + Secure Enclave); modifications d'entrées existantes gratuites</td>
+                <td>Entrées, photos, mémos vocaux et modifications illimités</td>
               </tr>
               <tr>
                 <td><strong>Horodatages RFC 3161 en direct (DigiCert / FreeTSA / Sectigo)</strong></td>
-                <td><strong>5</strong> premières entrées scellées en direct; à partir de la 6e, scellement local en file <code>pending-tsa</code></td>
+                <td>Inclus en direct sur vos <strong>3</strong> premières entrées scellées</td>
                 <td>Horodatages illimités + rattrapage automatique des entrées <code>pending-tsa</code></td>
               </tr>
               <tr>
                 <td><strong>PDF de cour</strong></td>
-                <td>Aperçu gratuit dans l'app avec filigrane</td>
-                <td>PDF d'affidavit sans filigrane (index chronologique, <code>Page X sur Y</code> et numérotation Bates)</td>
+                <td>Aperçu intégré avec filigrane (consultation uniquement)</td>
+                <td>PDF d'affidavit sans filigrane (Pro ou <strong>Passe d'export unique 29,99 $ US</strong>)</td>
               </tr>
               <tr>
-                <td><strong>Exports ZIP de vérification et CSV</strong></td>
-                <td>Pro requis</td>
-                <td>Archive ZIP auto-vérifiable (originaux, jetons <code>.tsr</code>, certificats PEM, caviardage, <code>verify.html</code> et <code>verify.py</code> hors ligne) + CSV</td>
+                <td><strong>Exports ZIP, partage <code>.proofshare</code> et CSV</strong></td>
+                <td>Pro ou Passe d'export requis</td>
+                <td>Inclus avec Pro ou <strong>Passe d'export unique 29,99 $ US</strong> (originaux, <code>.tsr</code>, <code>share_policy.json</code>, <code>verify.html</code> et <code>verify.py</code> hors ligne)</td>
               </tr>
               <tr>
                 <td><strong>Importation en lot et OCR</strong></td>
@@ -258,7 +258,7 @@
         <details class="faq-item" open>
           <summary>Que signifie le statut « pending-tsa » et comment l'horodatage se met-il à jour?</summary>
           <div class="faq-body">
-            Lorsqu'une entrée est enregistrée hors ligne ou après les 5 horodatages RFC 3161 gratuits, ProofLog la scelle tout de même localement avec la chaîne de hachage v8 complète et la signature matérielle, puis l'identifie comme <code>pending-tsa</code>. Dès que vous passez à ProofLog Pro (ou tirez vers le bas sur la Chronologie en ligne), ces entrées reçoivent automatiquement leur jeton d'horodatage.
+            Lorsqu'une entrée est enregistrée hors ligne ou lorsque les serveurs d'horodatage sont temporairement inaccessibles, ProofLog la scelle tout de même localement avec la chaîne de hachage v8 complète et la signature matérielle, puis l'identifie comme <code>pending-tsa</code>. Dès que vous passez à ProofLog Pro (ou tirez vers le bas sur la Chronologie en ligne), ces entrées reçoivent automatiquement leur jeton d'horodatage.
           </div>
         </details>
 
